@@ -263,11 +263,13 @@ function layout({
           ${nav}
         </nav>
       </div>
-      <nav class="footer-friends" aria-label="友情链接">
-        <span>友情链接</span>
-        <a href="https://www.entacast.com" target="_blank" rel="noopener noreferrer">映台软件</a>
-      </nav>
-      <small class="footer-copyright">© ${copyrightYear} ${band} · 保留所有权利</small>
+      <div class="footer-bottom">
+        <nav class="footer-friends" aria-label="友情链接">
+          <span>友情链接</span>
+          <a href="https://www.entacast.com" target="_blank" rel="noopener noreferrer">映台软件 <span aria-hidden="true">↗</span></a>
+        </nav>
+        <small class="footer-copyright">© ${copyrightYear} ${band} · 保留所有权利</small>
+      </div>
     </div>
   </footer>
   <audio id="site-audio" preload="metadata" hidden></audio>
